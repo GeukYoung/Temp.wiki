@@ -1,4 +1,4 @@
-`# Revising the previous code to complete the syntax error and provide the full code for the requested adjustments.
+# Revising the previous code to complete the syntax error and provide the full code for the requested adjustments.
 
 import matplotlib.pyplot as plt
 import numpy as np
@@ -83,4 +83,4 @@ axs[2, 1].text(0.35, 0.25, "(94)", ha='left', va='center', color=colors[2], font
 axs[2, 1].axis('off')
 
 # plt.tight_layout()
-plt.show()`
+plt.show()
